@@ -1,0 +1,16 @@
+.DS_Store
+
+# C
+main
+
+# Rust
+Cargo.lock
+Cargo.toml
+/target
+
+# Scala
+.bsp/
+.scala-build/
+
+# Kotlin
+main.jar
